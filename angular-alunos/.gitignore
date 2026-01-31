@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Angular
+dist/
+.angular/
+out-tsc/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local

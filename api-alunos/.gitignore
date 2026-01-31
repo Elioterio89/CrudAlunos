@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+# Dependencies
+packages/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+appsettings.local.json
+.env
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
